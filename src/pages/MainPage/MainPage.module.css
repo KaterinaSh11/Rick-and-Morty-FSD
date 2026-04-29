@@ -1,0 +1,22 @@
+.main {
+  min-height: calc(100vh - 70px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.title {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.text {
+  font-size: 18px;
+  max-width: 600px;
+  line-height: 1.6;
+  color: #cccccc;
+}
