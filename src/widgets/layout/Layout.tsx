@@ -1,7 +1,7 @@
 import { Outlet } from "react-router-dom";
-import { Navbar } from "../Navbar/Navbar";
-import { useAuth } from "../../AuthContext";
-import { ErrorBoundary } from "../";
+import { Navbar } from "../navbar/Navbar";
+import { useAuth } from "../../app/providers/AuthContext";
+import { ErrorBoundary } from "../../app/providers/ErrorBoundary";
 import { Suspense } from "react";
 
 export const Layout = () => {

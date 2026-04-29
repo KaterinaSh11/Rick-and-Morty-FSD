@@ -1,7 +1,7 @@
 import { useNavigate, useParams } from "react-router-dom";
 import { useEffect, useState } from "react";
-import type { Location } from "../../types";
-import styles from "../styles/card.module.css";
+import type { Location } from "../../shared/types/types";
+import styles from "../../shared/ui/card/card.module.css";
 
 const LocationDetail = () => {
   const { id } = useParams<{ id: string }>();
