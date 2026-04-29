@@ -25,6 +25,11 @@ export type Episode = {
   created: string;
 };
 
+export type BaseItem = {
+  id: number;
+  name: string;
+};
+
 export type CategoryType = "characters" | "locations" | "episodes";
 
 export type CategoryItem = Character | Location | Episode;

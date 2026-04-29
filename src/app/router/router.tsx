@@ -4,18 +4,18 @@ import {
   Route,
 } from "react-router-dom";
 
-import { ProtectedRoute } from "./components";
-import { Layout } from "./components";
+import { ProtectedRoute } from "./ProtectedRoute";
+import { Layout } from "../../widgets/layout/Layout";
 import { lazy } from "react";
-import "./App.css";
+import "../styles/App.css";
 
-const MainPage = lazy(() => import("./pages/MainPage/MainPage"));
-const CategoriesPage = lazy(() => import("./pages/CategoriesPage/CategoriesPage"));
-const CharacterDetail = lazy(() => import("./pages/CharacterDetail/CharacterDetail"));
-const LocationDetail = lazy(() => import("./pages/LocationDetail/LocationDetail"));
-const EpisodeDetail = lazy(() => import("./pages/EpisodeDetail/EpisodeDetail"));
-const Login = lazy(() => import("./pages/Login/Login"));
-const NotFound = lazy(() => import("./pages/NotFound"));
+const MainPage = lazy(() => import("../../pages/main/MainPage"));
+const CategoriesPage = lazy(() => import("../../pages/categories/CategoriesPage"));
+const CharacterDetail = lazy(() => import("../../pages/character-detail/CharacterDetail"));
+const LocationDetail = lazy(() => import("../../pages/location-detail/LocationDetail"));
+const EpisodeDetail = lazy(() => import("../../pages/episode-detail/EpisodeDetail"));
+const Login = lazy(() => import("../../pages/login/Login"));
+const NotFound = lazy(() => import("../../pages/not-found/NotFound"));
 
  
 export const router = createBrowserRouter(

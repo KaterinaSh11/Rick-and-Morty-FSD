@@ -1,7 +1,7 @@
 import { useNavigate, useParams } from "react-router-dom";
 import { useEffect, useState } from "react";
-import type { Episode } from "../../types";
-import styles from "../styles/card.module.css";
+import type { Episode } from "../../shared/types/types";
+import styles from "../../shared/ui/card/card.module.css";
 
 const EpisodeDetail = () => {
   const { id } = useParams<{ id: string }>();

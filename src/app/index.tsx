@@ -1,8 +1,8 @@
 import { createRoot } from 'react-dom/client';
 import { RouterProvider } from "react-router-dom";
-import { AuthProvider } from "./AuthContext";
-import { router } from './router';
-import './index.css';
+import { AuthProvider } from "./providers/AuthContext";
+import { router } from './router/router';
+import './styles/index.css';
 
 const rootElement = document.getElementById('root');
 

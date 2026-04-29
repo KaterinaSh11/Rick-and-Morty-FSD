@@ -1,0 +1,12 @@
+ .category-card {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.category-card-h2 {
+  text-transform: capitalize;
+  margin-bottom: 30px;
+  text-align: center;
+  font-size: 28px;
+}
